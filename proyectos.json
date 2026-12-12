@@ -1,20 +1,5 @@
 [
   {
-    "id": "pulso",
-    "title": "Pulso Cloud SaaS",
-    "category": "Sistema SaaS",
-    "year": "2025",
-    "domain": "pulsocloud.io",
-    "url": "https://pulsocloud.io",
-    "image": "https://lh3.googleusercontent.com/aida/ALJJyrB0XTCGZybv9iqN-iR1Qh8QmgqxAPQt2zw5PNoNV1x1RJUUJNGVVhtXfzxSQUM1Mec8tRZKC8D146rvPJkhTLiMrk-4nH-NjbZhTcjhJ584BLL1enyVqQc2E8pz3iRpZScM_rmuX9oprbQyEnOtBL1S60OFWPw8cwMuuLlHHqmcgBiYhphUrg6yG-bytK89GeVy7zk1lk3Z5Mik7a7nJSTolFjFL52IznS6KdasSucQ8z2lzbh3HRKCwg",
-    "summary": "Dashboard B2B de analítica operativa.",
-    "deliverables": [
-      "Dashboard modular con tablas y gráficos claros",
-      "Flujo de planes y suscripciones integrado",
-      "Arquitectura de alto rendimiento y SEO técnico"
-    ]
-  },
-  {
     "id": "vita",
     "title": "Clínica Vita Digital",
     "category": "Aplicación Web",
