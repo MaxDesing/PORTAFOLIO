@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kubo",
+    "title": "Kubo Arquitectura",
+    "category": "Sitio Editorial",
+    "year": "2026",
+    "domain": "kuboestudio.com",
+    "url": "https://kuboestudio.com",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrDbn3UzjT9i9r1j0d8hU3CPIWZ0S5yFtPLwwUf62AswDGG6m1eCNh2iRCxKssIdfA9C_TaC5mYhmG1aqp6WvKrXMuRQM3GoePGcdzRVcIMTpuBkIe1DaDl0UIIlUoX3yFnIGhjmbr42pq6PUUIstBevEHkDWnMjcSdm0BCSMlR8TuC0azqW2a93DbIVuNXBXVQ6lu8tn1VLGevF5A7TJBZuX-U8BDW7ywux1F54qNkpgcyxUilG6up3EBgCJEI-Ogc",
+    "summary": "Portafolio editorial para estudio de arquitectura.",
+    "deliverables": [
+      "Portafolio visual de carga progresiva en alta resolución",
+      "Tipografía editorial y navegación minimalista",
+      "Formulario de contacto directo para nuevos proyectos"
+    ]
+  },
+  {
+    "id": "aura",
+    "title": "Aura Sound Store",
+    "category": "E-Commerce",
+    "year": "2025",
+    "domain": "aurasound.store",
+    "url": "https://aurasound.store",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrAwDNRo9yj9s6jgaE-iyrQTJK3BnerxNmCcaW-uxTX4lmLHVBlWZKMbDsSNrAJ4FlQrqhLPp5Bum9WuDONPDv4IHktDglwqAIyWk0fswkmGgmzWo-Nnd2fle1aZlAMN_IwqZmgtZGpLmdzZS_ArOc0aTbh8l2gNvqZwqgb1WUmwS9EjGmhACSFP1QD9WQBzZ4T7pyJSpCtaTpKDsdHFz4g3A9qWqCXYcPRU3KykkbdqJTPe1UgGlLXR_KHSyeQ",
+    "summary": "Tienda online de audio inalámbrico.",
+    "deliverables": [
+      "Catálogo filtrable por especificaciones y color",
+      "Checkout ágil optimizado para compras desde móvil",
+      "Integración de seguimiento de pedidos"
+    ]
+  },
+  {
+    "id": "pulso",
+    "title": "Pulso Cloud SaaS",
+    "category": "Sistema SaaS",
+    "year": "2025",
+    "domain": "pulsocloud.io",
+    "url": "https://pulsocloud.io",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrB0XTCGZybv9iqN-iR1Qh8QmgqxAPQt2zw5PNoNV1x1RJUUJNGVVhtXfzxSQUM1Mec8tRZKC8D146rvPJkhTLiMrk-4nH-NjbZhTcjhJ584BLL1enyVqQc2E8pz3iRpZScM_rmuX9oprbQyEnOtBL1S60OFWPw8cwMuuLlHHqmcgBiYhphUrg6yG-bytK89GeVy7zk1lk3Z5Mik7a7nJSTolFjFL52IznS6KdasSucQ8z2lzbh3HRKCwg",
+    "summary": "Dashboard B2B de analítica operativa.",
+    "deliverables": [
+      "Dashboard modular con tablas y gráficos claros",
+      "Flujo de planes y suscripciones integrado",
+      "Arquitectura de alto rendimiento y SEO técnico"
+    ]
+  },
+  {
+    "id": "vita",
+    "title": "Clínica Vita Digital",
+    "category": "Aplicación Web",
+    "year": "2025",
+    "domain": "clinicavita.med",
+    "url": "https://clinicavita.med",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrAWagtHmIgeayx98PO5kMjQweMa2h3Qo-M-Ei4f0yvcmHhVPDfHwQaFHK20nJvTMp8wiJELP61D7PmJ_ft6uwSBAIjW6PUAbh-nszU5j9l2ySYnz6pTIVKvusJwlYSFVWbmX0iEyGIvMDecbSdJFKaBEwBkhlhYVSh47BvjtFx2b_A0FICb73OqQBHh_5C284PhOtGz7UbCyUCKRpzqR4M_nHJ8bbzIArzCAIZVS8L0DFrF1p3hVJKZ",
+    "summary": "Portal médico con reserva de citas online.",
+    "deliverables": [
+      "Buscador de especialistas y agenda en línea",
+      "Portal de pacientes accesible desde cualquier dispositivo",
+      "Velocidad de carga optimizada para redes móviles"
+    ]
+  }
+]
