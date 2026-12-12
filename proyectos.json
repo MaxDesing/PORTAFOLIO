@@ -1,17 +1,1 @@
-[
-  {
-    "id": "vita",
-    "title": "Clínica Vita Digital",
-    "category": "Aplicación Web",
-    "year": "2025",
-    "domain": "clinicavita.med",
-    "url": "https://clinicavita.med",
-    "image": "https://lh3.googleusercontent.com/aida/ALJJyrAWagtHmIgeayx98PO5kMjQweMa2h3Qo-M-Ei4f0yvcmHhVPDfHwQaFHK20nJvTMp8wiJELP61D7PmJ_ft6uwSBAIjW6PUAbh-nszU5j9l2ySYnz6pTIVKvusJwlYSFVWbmX0iEyGIvMDecbSdJFKaBEwBkhlhYVSh47BvjtFx2b_A0FICb73OqQBHh_5C284PhOtGz7UbCyUCKRpzqR4M_nHJ8bbzIArzCAIZVS8L0DFrF1p3hVJKZ",
-    "summary": "Portal médico con reserva de citas online.",
-    "deliverables": [
-      "Buscador de especialistas y agenda en línea",
-      "Portal de pacientes accesible desde cualquier dispositivo",
-      "Velocidad de carga optimizada para redes móviles"
-    ]
-  }
-]
+[]
