@@ -1,20 +1,5 @@
 [
   {
-    "id": "aura",
-    "title": "Aura Sound Store",
-    "category": "E-Commerce",
-    "year": "2025",
-    "domain": "aurasound.store",
-    "url": "https://aurasound.store",
-    "image": "https://lh3.googleusercontent.com/aida/ALJJyrAwDNRo9yj9s6jgaE-iyrQTJK3BnerxNmCcaW-uxTX4lmLHVBlWZKMbDsSNrAJ4FlQrqhLPp5Bum9WuDONPDv4IHktDglwqAIyWk0fswkmGgmzWo-Nnd2fle1aZlAMN_IwqZmgtZGpLmdzZS_ArOc0aTbh8l2gNvqZwqgb1WUmwS9EjGmhACSFP1QD9WQBzZ4T7pyJSpCtaTpKDsdHFz4g3A9qWqCXYcPRU3KykkbdqJTPe1UgGlLXR_KHSyeQ",
-    "summary": "Tienda online de audio inalámbrico.",
-    "deliverables": [
-      "Catálogo filtrable por especificaciones y color",
-      "Checkout ágil optimizado para compras desde móvil",
-      "Integración de seguimiento de pedidos"
-    ]
-  },
-  {
     "id": "pulso",
     "title": "Pulso Cloud SaaS",
     "category": "Sistema SaaS",
