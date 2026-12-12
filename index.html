@@ -191,19 +191,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     @keyframes rise { 0% { transform: translateY(0) scale(.6); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-720px) scale(1); opacity: 0; } }
     .hero-img { position: relative; z-index: 1; opacity: 0; transform: translateY(24px) scale(.97); transition: opacity .9s cubic-bezier(.2,0,0,1), transform .9s cubic-bezier(.2,0,0,1); will-change: opacity, transform; }
     .hero-img.loaded { opacity: 1; transform: none; }
-    .hero-img.loaded.floating { animation: floatY 6s ease-in-out infinite; }
-    .hero-halo { position: relative; }
-    .hero-halo::before { content: ""; position: absolute; inset: 6% 6% 0; z-index: 0; pointer-events: none;
-      background: radial-gradient(ellipse at 50% 60%, rgba(109,19,242,.55), rgba(0,230,118,.12) 45%, transparent 70%);
-      animation: glowPulse 5s ease-in-out infinite; }
-    .hero-wrap-m { min-height: min(88vw, 340px); align-items: flex-end; }
+            .hero-halo::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      background: radial-gradient(closest-side at 50% 55%, rgba(109,19,242,.5), rgba(0,230,118,.12) 55%, transparent 100%);
+      animation: haloIn 1.4s ease both; }
+    @keyframes haloIn { from { opacity: 0; } to { opacity: 1; } }
+    .hero-wrap-m { position: relative; align-items: flex-end; }
     .shimmer-text { background: linear-gradient(100deg, #D1BCFF 20%, #FFFFFF 40%, #D1BCFF 60%); background-size: 200% 100%;
       -webkit-background-clip: text; background-clip: text; color: transparent !important; animation: shimmerText 4.5s linear infinite; }
     #portafolio a[href="#proyectos"] .material-symbols-outlined { animation: bounceY 1.6s ease-in-out infinite; }
     .spark { position: absolute; bottom: -10px; border-radius: 9999px; background: #00E676; box-shadow: 0 0 10px 2px rgba(0,230,118,.7); opacity: 0; pointer-events: none; animation: rise linear infinite; }
     .hero-paused .blob, .hero-paused .spark, .hero-paused .hero-img, .hero-paused .hero-halo::before, .hero-paused .shimmer-text { animation-play-state: paused; }
     @media (max-width: 1023px) {
-      .hero-img { -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); }
+      .hero-wrap-m { margin-top: -64px; margin-bottom: -32px; }
+      .hero-wrap-m.hero-halo::before { inset: 0 -14%; }
+      .hero-img-m { flex: none; width: min(112vw, 520px); max-width: none; height: auto; aspect-ratio: auto 1 / 1; }
     }
 
     /* ===== Responsivo ===== */
@@ -314,7 +315,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Imagen móvil/tablet -->
           <div class="hero-halo hero-wrap-m lg:hidden flex justify-center self-end w-full">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSTAaeRe3l7hjl9V0kY9VhkKXLiURUxomVUdKUnXjE9VOMxf77PlPY0zAw9fi-casbibYe-gDiyIMBuAwQTHrFRWizeg_lj7Eml_AfK3Bw9HNKxk_OmCxq4xL_piEgCnBwE1hrfGORirRIRnXGcitlqNF9orrfoBr7jCOSZoG2wjwLfI9-VQHmAB7bsY7B0_FUn3FoPrbfvwIKL8Ycw9_E1dR9xkOh65cEbdVu1uckIHD25g1bMopDwec" alt="Retrato futurista con visor de realidad virtual — Max" class="hero-img w-full max-w-sm md:max-w-md object-contain object-bottom block" decoding="async" fetchpriority="high">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSTAaeRe3l7hjl9V0kY9VhkKXLiURUxomVUdKUnXjE9VOMxf77PlPY0zAw9fi-casbibYe-gDiyIMBuAwQTHrFRWizeg_lj7Eml_AfK3Bw9HNKxk_OmCxq4xL_piEgCnBwE1hrfGORirRIRnXGcitlqNF9orrfoBr7jCOSZoG2wjwLfI9-VQHmAB7bsY7B0_FUn3FoPrbfvwIKL8Ycw9_E1dR9xkOh65cEbdVu1uckIHD25g1bMopDwec" alt="Retrato futurista con visor de realidad virtual — Max" class="hero-img hero-img-m object-contain object-bottom block" decoding="async" fetchpriority="high">
           </div>
         </div>
       </section>
@@ -1460,7 +1461,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const done = () => {
         if (img.classList.contains('loaded')) return;
         img.classList.add('loaded');
-        setTimeout(() => img.classList.add('floating'), 950);
       };
       if (img.complete && img.naturalWidth) done();
       else { img.addEventListener('load', done, { once: true }); img.addEventListener('error', done, { once: true }); }
