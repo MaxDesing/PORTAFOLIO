@@ -165,6 +165,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     #portafolio .hero-up.hero-tag { animation-delay: .3s; }
     #portafolio .hero-up.hero-text { animation-delay: .45s; }
     #portafolio .hero-up.hero-cta { animation-delay: .6s; }
+    #portafolio .hero-cta { position: relative; z-index: 2; }
     .card-in { animation: cardIn .6s cubic-bezier(.2,0,0,1) backwards; }
     .float-img { animation: floatY 6s ease-in-out infinite; }
     .blob { position: absolute; border-radius: 9999px; pointer-events: none; will-change: transform; animation: drift 14s ease-in-out infinite; }
@@ -202,7 +203,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .spark { position: absolute; bottom: -10px; border-radius: 9999px; background: #00E676; box-shadow: 0 0 10px 2px rgba(0,230,118,.7); opacity: 0; pointer-events: none; animation: rise linear infinite; }
     .hero-paused .blob, .hero-paused .spark, .hero-paused .hero-img, .hero-paused .hero-halo::before, .hero-paused .shimmer-text { animation-play-state: paused; }
     @media (max-width: 1023px) {
-      .hero-wrap-m { margin-top: -64px; margin-bottom: -32px; }
+      .hero-wrap-m { margin-top: -20px; margin-bottom: -32px; }
       .hero-wrap-m.hero-halo::before { inset: 0 -14%; }
       .hero-img-m { flex: none; width: min(112vw, 520px); max-width: none; height: auto; aspect-ratio: auto 1 / 1; }
     }
