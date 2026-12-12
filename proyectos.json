@@ -1,20 +1,5 @@
 [
   {
-    "id": "kubo",
-    "title": "Kubo Arquitectura",
-    "category": "Sitio Editorial",
-    "year": "2026",
-    "domain": "kuboestudio.com",
-    "url": "https://kuboestudio.com",
-    "image": "https://lh3.googleusercontent.com/aida/ALJJyrDbn3UzjT9i9r1j0d8hU3CPIWZ0S5yFtPLwwUf62AswDGG6m1eCNh2iRCxKssIdfA9C_TaC5mYhmG1aqp6WvKrXMuRQM3GoePGcdzRVcIMTpuBkIe1DaDl0UIIlUoX3yFnIGhjmbr42pq6PUUIstBevEHkDWnMjcSdm0BCSMlR8TuC0azqW2a93DbIVuNXBXVQ6lu8tn1VLGevF5A7TJBZuX-U8BDW7ywux1F54qNkpgcyxUilG6up3EBgCJEI-Ogc",
-    "summary": "Portafolio editorial para estudio de arquitectura.",
-    "deliverables": [
-      "Portafolio visual de carga progresiva en alta resolución",
-      "Tipografía editorial y navegación minimalista",
-      "Formulario de contacto directo para nuevos proyectos"
-    ]
-  },
-  {
     "id": "aura",
     "title": "Aura Sound Store",
     "category": "E-Commerce",
